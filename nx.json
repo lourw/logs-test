@@ -15,7 +15,7 @@
     ]
   },
   "nxCloudUrl": "https://staging.nx.app",
-  "nxCloudId": "681363879965184c2b8b87d8",
+  "nxCloudId": "68db27e03efab46bf0957f28",
   "plugins": [
     {
       "plugin": "@nx/js/typescript",
