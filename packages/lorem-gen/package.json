@@ -23,8 +23,8 @@
     "generate-lorem": "./src/generate-lorem-cli.ts"
   },
   "scripts": {
-    "test-500": "node src/generate.js 5000000",
-    "test-1000": "node src/generate.js 10000000",
-    "test-1500": "node src/generate.js 15000000"
+    "test-50": "node src/generate.js 50000000",
+    "test-100": "node src/generate.js 100000000",
+    "test-150": "node src/generate.js 150000000"
   }
 }
